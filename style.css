@@ -1,0 +1,64 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: #ffff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #ffff;
+    text-decoration: none; /*remove o sublinhado*/
+    margin-left: 20px;
+    font-weight: bold; /*deixa os link em negrito*/
+}
+
+nav a:hover {
+    color: #09d1c7c5;
+}
+
+.destaque {
+    color:#09d1c7c5 ;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1200px; /*Limite a largura do conteúdo*/
+    margin: 0 auto;
+}
+
+section h2 {
+    margin-bottom: 20px; /*espaçamento entre o título e o conteudo*/
+    color: #0a22acd3;
+}
+
+.divona-servicos {
+    display: grid;
+    gap: 20px;
+    flex-wrap: wrap; /*para permitir que os intens quebrem para a proxima
+     linha em telas menores*/
+}
+
+.divinha-servicos {
+    background-color: #05d4f8cb;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(6, 52, 139, 0.877) ;
+    min-width: 250px; /*garante que cada serviço */
+}
